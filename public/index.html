@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DevOps Wordle</title>
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <main class="dw-wrap" id="dw-root">
+    <h2 class="sr-only">DevOps Wordle game with strict username profanity filter, six-character username limit, auto-refreshing leaderboard, and color-coded keyboard.</h2>
+
+    <div class="dw-modal" id="dw-name-modal">
+      <h4>Pick a name to start</h4>
+      <p>2&ndash;6 characters. Letters, numbers, underscore, dash. Be cool.</p>
+      <div class="dw-modal-row">
+        <input type="text" id="dw-name-input" placeholder="kal" maxlength="6" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+        <button id="dw-name-submit" type="button">Play</button>
+      </div>
+      <div class="dw-name-error" id="dw-name-error"></div>
+    </div>
+
+    <div class="dw-game dw-locked" id="dw-game">
+      <div class="dw-header">
+        <div>
+          <h3 class="dw-title">DevOps Wordle</h3>
+          <div class="dw-user" id="dw-user-display">Not playing yet</div>
+        </div>
+        <div class="dw-stats">
+          <div class="dw-stat">Score<strong id="dw-score">0</strong></div>
+          <div class="dw-stat">Streak<strong id="dw-streak">0</strong></div>
+          <div class="dw-stat">Best<strong id="dw-best">0</strong></div>
+        </div>
+      </div>
+      <div class="dw-grid" id="dw-grid"></div>
+      <div class="dw-status" id="dw-status">Guess the five-letter DevOps term</div>
+      <div class="dw-actions">
+        <button id="dw-hint" type="button">Hint (-15)</button>
+        <button id="dw-reset" type="button">New round</button>
+      </div>
+      <div class="dw-keyboard" id="dw-keyboard"></div>
+    </div>
+
+    <section class="dw-lb-wrap" aria-labelledby="dw-lb-title">
+      <div class="dw-lb-head">
+        <h4 id="dw-lb-title">Leaderboard</h4>
+        <span class="dw-lb-refresh" id="dw-refresh" role="button" tabindex="0">Refresh</span>
+      </div>
+      <table class="dw-lb-table">
+        <thead>
+          <tr><th style="width:36px;">#</th><th>Player</th><th style="text-align:right;">Score</th></tr>
+        </thead>
+        <tbody id="dw-lb-body"><tr><td colspan="3" class="dw-lb-empty">Nothing yet</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

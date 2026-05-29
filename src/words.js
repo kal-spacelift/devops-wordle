@@ -1,0 +1,15 @@
+const WORDS = [
+  'KAFKA','CACHE','PROXY','NGINX','BUILD','STACK','CLOUD','INDEX','QUERY','ROUTE',
+  'TOKEN','VAULT','AGENT','NODES','PATCH','IMAGE','ALIAS','BATCH','ASYNC','AWAIT',
+  'CHMOD','DEBUG','DRIFT','EVENT','FAULT','FETCH','FLAGS','FORGE','GRAPH','GROUP',
+  'INPUT','LOGIN','LOGIC','MERGE','MOUNT','PARSE','PORTS','QUEUE','RESET','SCOPE',
+  'SHELL','SHIFT','STATE','VHOST','REGEX','IPSEC','HOSTS','MICRO','AGILE','SCRUM',
+  'SHARD','CHAOS','AUDIT','PURGE','ABORT','DEPOT','READY','RAPID','REPOS','FORKS',
+  'CLONE'
+];
+
+function pickRandom() {
+  return WORDS[Math.floor(Math.random() * WORDS.length)];
+}
+
+module.exports = { WORDS, pickRandom };

@@ -1,0 +1,21 @@
+{
+  "name": "devops-wordle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wordle clone with five-letter cloud/DevOps terms. Express + Postgres.",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "obscenity": "^0.4.3",
+    "pg": "^8.13.1"
+  }
+}
